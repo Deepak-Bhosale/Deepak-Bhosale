@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Full+Stack+Developer+%7C+4.9+Years;React.js+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+TypeScript;Building+GenAI+%26+RAG+Applications" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=620&lines=Full+Stack+Developer+%7C+5%2B+Years;React.js+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+TypeScript;Building+GenAI+%26+RAG+Applications" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,7 +17,7 @@
 
 ### 🚀 About Me
 
-Full Stack Developer with **4.9 years** of experience shipping production web and mobile apps with **React.js, Next.js, Node.js, TypeScript and MongoDB**. Lately I've been building **AI products end to end**: RAG pipelines, embeddings, vector search and the UIs that sit on top of them.
+Full Stack Developer with **5+ years** of experience shipping production web and mobile apps with **React.js, Next.js, Node.js, TypeScript and MongoDB**. Lately I've been building **AI products end to end**: RAG pipelines, embeddings, vector search and the UIs that sit on top of them.
 
 - 🔭 Currently a **Software Engineer at Nimbusnext**, building **Yavi.AI**, an AI-powered document and data platform
 - 🧠 Working with **GenAI, RAG, LLMs, OpenAI API, embeddings and vector databases**
